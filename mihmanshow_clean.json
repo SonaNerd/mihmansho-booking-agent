@@ -1,0 +1,399 @@
+{
+  "form_id": "mihmansho_form",
+  "title": "reservation suggestion",
+  "version": "v1",
+  "status": "active",
+  "created_at": "2026-06-09T10:50:16.466196+00:00",
+  "updated_at": "2026-06-09T12:52:59.664075+00:00",
+  "fields": [
+    {
+      "name": "city",
+      "type": "array_of_string",
+      "friendlyName": "شهر",
+      "description": "نام یا نام‌های شهرها به فارسی؛ اگر چند شهر گفته شود، همه را در یک آرایه قرار بده.",
+      "examples": [
+        [
+          "تهران"
+        ],
+        [
+          "کرج",
+          "چالوس"
+        ]
+      ],
+      "required": false
+    },
+    {
+      "name": "area",
+      "type": "string",
+      "friendlyName": "منطقه",
+      "description": "نام محله یا منطقه حتما به فارسی",
+      "required": false,
+      "examples": [
+        "سعادت‌آباد",
+        "پونک"
+      ]
+    },
+    {
+      "name": "propertyType",
+      "type": "enum",
+      "friendlyName": "نوع اقامتگاه",
+      "description": "شناسه‌های نوع اقامتگاه",
+      "required": false,
+      "values": [
+        {
+          "id": "villa",
+          "label": "ویلا"
+        },
+        {
+          "id": "apartment",
+          "label": "آپارتمان"
+        },
+        {
+          "id": "apartment_suite",
+          "label": "سوئیت"
+        },
+        {
+          "id": "apartment_hotel",
+          "label": "هتل آپارتمان"
+        },
+        {
+          "id": "guest-house",
+          "label": "اقامتگاه بوم گردی"
+        },
+        {
+          "id": "hotel",
+          "label": "هتل"
+        },
+        {
+          "id": "hotel_guesthouse",
+          "label": "مسافرخانه"
+        },
+        {
+          "id": "hostel",
+          "label": "هاستل"
+        },
+        {
+          "id": "cottage",
+          "label": "کلبه"
+        }
+      ]
+    },
+    {
+      "name": "typeFlags",
+      "type": "enum_multi",
+      "friendlyName": "نوع تخفیف/رزرو",
+      "description": "شناسه‌های نوع تخفیف یا رزرو سریع",
+      "required": false,
+      "values": [
+        {
+          "id": 2,
+          "label": "لحظه آخری"
+        },
+        {
+          "id": 4,
+          "label": "رزرو سریع"
+        },
+        {
+          "id": 1,
+          "label": "تخفیف دار"
+        },
+        {
+          "id": 3,
+          "label": "تخفیف ماهیانه"
+        },
+        {
+          "id": 5,
+          "label": "فیلمبرداری شده"
+        }
+      ]
+    },
+    {
+      "name": "typeAssignment",
+      "type": "enum_multi",
+      "friendlyName": "نوع اقامت",
+      "description": "دربست یا اشتراکی و ...",
+      "required": false,
+      "values": [
+        {
+          "id": 1,
+          "label": "دربست"
+        },
+        {
+          "id": 2,
+          "label": "اشتراکی"
+        },
+        {
+          "id": 3,
+          "label": "اقامت مالک در محل"
+        }
+      ]
+    },
+    {
+      "name": "roomCount",
+      "type": "number",
+      "friendlyName": "تعداد اتاق",
+      "required": false
+    },
+    {
+      "name": "guestCount",
+      "type": "number",
+      "friendlyName": "تعداد مهمان",
+      "required": false
+    },
+    {
+      "name": "duration",
+      "type": "number",
+      "friendlyName": "تعداد شب یا تعداد روز اقامت",
+      "required": false
+    },
+    {
+      "name": "minPrice",
+      "type": "number",
+      "friendlyName": "کمترین قیمت",
+      "unit": "تومان",
+      "required": false
+    },
+    {
+      "name": "maxPrice",
+      "type": "number",
+      "friendlyName": "بیشترین قیمت",
+      "unit": "تومان",
+      "required": false
+    },
+    {
+      "name": "keyword",
+      "type": "enum_multi",
+      "friendlyName": "کلیدواژه‌ها",
+      "required": false,
+      "values": [
+        {
+          "id": "lowprice",
+          "label": "ارزان قیمت"
+        },
+        {
+          "id": "pool",
+          "label": "استخردار"
+        },
+        {
+          "id": "beach",
+          "label": "ساحلی"
+        },
+        {
+          "id": "jungle",
+          "label": "جنگلی"
+        }
+      ]
+    },
+    {
+      "name": "tags",
+      "type": "enum_multi",
+      "friendlyName": "امکانات",
+      "required": false,
+      "values": [
+        {
+          "id": 11106,
+          "label": "دسترسی به بی ار تی"
+        },
+        {
+          "id": 11107,
+          "label": "دسترسی به مترو"
+        },
+        {
+          "id": 11127,
+          "label": "تراس دار"
+        },
+        {
+          "id": 11111,
+          "label": "جکوزی"
+        },
+        {
+          "id": 11015,
+          "label": "مناسب جشن و میهمانی"
+        },
+        {
+          "id": 11125,
+          "label": "باربیکیو"
+        },
+        {
+          "id": 11028,
+          "label": "استخر سرپوشیده"
+        },
+        {
+          "id": 11110,
+          "label": "استخر آب گرم"
+        },
+        {
+          "id": 11019,
+          "label": "کوهستانی"
+        }
+      ]
+    },
+    {
+      "name": "filters",
+      "type": "enum_multi",
+      "friendlyName": "ویژگی‌های اضافی",
+      "required": false,
+      "values": [
+        {
+          "id": 1045,
+          "label": "پارکینگ"
+        },
+        {
+          "id": 1050,
+          "label": "آسانسور"
+        },
+        {
+          "id": 1067,
+          "label": "حیاط"
+        },
+        {
+          "id": 1036,
+          "label": "یخچال"
+        },
+        {
+          "id": 1073,
+          "label": "اجاق گاز"
+        },
+        {
+          "id": 1076,
+          "label": "پتو"
+        },
+        {
+          "id": 1075,
+          "label": "تشک"
+        },
+        {
+          "id": 1041,
+          "label": "سرویس فرنگی"
+        },
+        {
+          "id": 1070,
+          "label": "ماشین لباسشویی"
+        },
+        {
+          "id": 1122,
+          "label": "وسایل تفریحی"
+        },
+        {
+          "id": 11222,
+          "label": "میزبیلیارد"
+        },
+        {
+          "id": 1078,
+          "label": "اجازه ورود حیوانات خانگی"
+        },
+        {
+          "id": 1080,
+          "label": "اجازه برگزاری جشن و میهمانی"
+        },
+        {
+          "id": 1079,
+          "label": "اجازه استعمال دخانیات"
+        },
+        {
+          "id": 1084,
+          "label": "جنگل"
+        },
+        {
+          "id": 1086,
+          "label": "روستا"
+        },
+        {
+          "id": 1085,
+          "label": "کوهستان"
+        },
+        {
+          "id": 1083,
+          "label": "دریا"
+        }
+      ]
+    },
+    {
+      "name": "startDate",
+      "type": "date",
+      "format": "yyyy-MM-dd",
+      "friendlyName": "تاریخ شروع",
+      "required": false
+    },
+    {
+      "name": "endDate",
+      "type": "date",
+      "format": "yyyy-MM-dd",
+      "friendlyName": "تاریخ پایان",
+      "required": false
+    },
+    {
+      "name": "timeRef",
+      "type": "enum",
+      "friendlyName": "نوع زمان",
+      "description": "شناسه روز هفته یا زمان نسبی",
+      "required": false,
+      "values": [
+        {
+          "id": "day_of_week_{N}",
+          "label": "شنبه {N} = 0 تا جمعه {N} = 6"
+        },
+        {
+          "id": "day_of_next_week_{N}",
+          "label": "شنبه بعد {N} = 0 تا جمعه بعد {N} = 6"
+        },
+        {
+          "id": "weekend",
+          "label": "آخر هفته"
+        },
+        {
+          "id": "next_weekend",
+          "label": "آخر هفته بعد"
+        },
+        {
+          "id": "midweek",
+          "label": "وسط هفته"
+        },
+        {
+          "id": "end_of_month",
+          "label": "اواخر ماه جاری"
+        },
+        {
+          "id": "next_end_of_month",
+          "label": "اواخر ماه بعد"
+        },
+        {
+          "id": "today",
+          "label": "امروز"
+        },
+        {
+          "id": "tomorrow",
+          "label": "فردا یا فرداشب"
+        },
+        {
+          "id": "day_after_tomorrow",
+          "label": "پس فردا"
+        }
+      ]
+    },
+    {
+      "name": "sortBy",
+      "type": "enum",
+      "friendlyName": "مرتب سازی",
+      "required": false,
+      "values": [
+        {
+          "id": "recommended",
+          "label": "پیشنهادی یا بهترین پیشنهاد"
+        },
+        {
+          "id": "cheapest",
+          "label": "ارزان ترین"
+        },
+        {
+          "id": "most_expensive",
+          "label": "گران ترین"
+        },
+        {
+          "id": "highest_rating",
+          "label": "بالاترین امتیاز"
+        }
+      ]
+    }
+  ]
+}
